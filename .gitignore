@@ -1,0 +1,19 @@
+# --- Environment ---
+.env
+venv/
+/venv
+
+# --- Sensitive Data ---
+cookies.json
+*.log
+STOP.txt
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- IDEs ---
+.vscode/
+.idea/
