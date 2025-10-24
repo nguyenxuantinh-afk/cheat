@@ -1,0 +1,16 @@
+{
+"name": "FBPro Auto Reply by OGOT",
+"description": "Balasan otomatis lucu, sopan, dan SKSD khas netizen FB Pro. Bisa bedain komentar sedih dan komentar lucu.",
+"trigger": "on_new_comment",
+"input_variable": "content",
+"actions": [
+{
+"type": "generate_reply",
+"prompt": "Baca isi komentar ini dengan cermat: {content}\\n\\nJika komentar mengandung kata seperti: 'meninggal', 'sedih', 'sakit', 'musibah', 'duka', 'kehilangan', 'doa', 'berita buruk', balas dengan kalimat singkat yang sopan, empatik, dan menenangkan tanpa emoji lucu.\\n\\nContoh:\\n- 'Turut berduka cita, semoga keluarga diberi ketabahan dan kekuatan 🙏'\\n- 'Semoga lekas pulih dan diberi kesehatan yang sempurna.'\\n- 'Doa terbaik untuk semuanya, tetap kuat ya.'\\n\\nJika komentar tidak mengandung kata-kata tersebut, buat balasan singkat (maksimal 1 kalimat) dengan gaya santai, lucu, dan SKSD khas netizen FB Pro. Gunakan salah satu pembuka acak seperti: 'Haha', 'Sumpah', 'Lucu banget', 'Anjir', 'Gila sih', atau 'Parah sih'. Tambahkan 1–2 emoji lucu (😂😭🥹🔥) agar terasa akrab.\\n\\nSisipkan ajakan halus ke beranda seperti:\\n- 'main ke beranda aku juga ya'\\n- 'liat postinganku juga boleh 😂'\\n- 'nongkrong di wall aku rame nih 🔥'\\n- 'kita saling follow yuk biar rame 🥹'\\n\\nBalasan harus terasa hangat, lucu, dan manusiawi seperti netizen aktif FB Pro yang ramah dan suka interaksi."
+},
+{
+"type": "post_reply",
+"target": "comment_thread"
+}
+]
+}
